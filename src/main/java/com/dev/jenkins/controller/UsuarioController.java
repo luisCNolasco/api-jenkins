@@ -27,6 +27,11 @@ public class UsuarioController {
         return ResponseEntity.ok(service.findAll());
     }
 
+    @GetMapping("/dos")
+    public ResponseEntity<List<Usuario>> findAll2() {
+        return ResponseEntity.ok(service.findAll());
+    }
+
     @PostMapping
     public ResponseEntity<Usuario> save(@RequestBody Usuario usuario) {
         return ResponseEntity.created(URI.create("/api/usuarios/".concat("1"))).body(usuario);
